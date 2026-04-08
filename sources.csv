@@ -1,0 +1,12 @@
+priority,category,source_name,url_or_query,notes
+1,channel,Alex Hormozi YouTube channel,https://www.youtube.com/@AlexHormozi,Use the full channel URL instead of the /videos tab when scraping.
+1,books,$100M Offers audiobook,https://www.youtube.com/results?search_query=Alex+Hormozi+%24100M+Offers+full+audiobook,Highest-value source per byte.
+1,books,$100M Leads audiobook,https://www.youtube.com/results?search_query=Alex+Hormozi+%24100M+Leads+full+audiobook,Highest-value source per byte.
+1,books,$100M Money Models audiobook,https://www.youtube.com/results?search_query=Alex+Hormozi+%24100M+Money+Models+full+audiobook,Highest-value source per byte.
+2,guest-podcasts,Diary of a CEO,https://www.youtube.com/results?search_query=Alex+Hormozi+Diary+of+a+CEO,High-value off-script material.
+2,guest-podcasts,Impact Theory,https://www.youtube.com/results?search_query=Alex+Hormozi+Impact+Theory,Good pushback and edge cases.
+2,guest-podcasts,School of Greatness,https://www.youtube.com/results?search_query=Alex+Hormozi+School+of+Greatness,Useful long-form interview material.
+2,guest-podcasts,Modern Wisdom,https://www.youtube.com/results?search_query=Alex+Hormozi+Modern+Wisdom,Useful long-form interview material.
+2,guest-podcasts,Danny Miranda,https://www.youtube.com/results?search_query=Alex+Hormozi+Danny+Miranda,Useful long-form interview material.
+3,social,X profile,https://x.com/AlexHormozi,Best used for manual curation of short punchy formulations.
+4,inventory,Filtered full-length video list,/documents/alex-hormozi-videos.md,Local inventory generated during the build.
